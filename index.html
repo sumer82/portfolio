@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Optimization -->
+    <title>Sumer Kumar | High-Performance Backend Engineer & Fintech Systems Architect</title>
+    <meta name="description"
+        content="Portfolio of Sumer Kumar, Associate Software Engineer at Nomura Research Institute. Specialized in high-throughput backend services (10K+ TPS), Kafka pipelines, Spring Boot microservices, and reliable distributed banking engines.">
+    <meta name="keywords"
+        content="Sumer Kumar, Software Engineer, Backend Engineer, Nomura, Fintech, Spring Boot, Java, Kafka, Microservices, Systems Architect, Kolkata, B.Tech CSE">
+    <meta name="author" content="Sumer Kumar">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Sumer Kumar | High-Performance Systems Engineer">
+    <meta property="og:description"
+        content="Specializing in building scalable, 99.9% uptime backend services and fintech microservices. Explore my live interactive dashboard portfolio.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://linkedin.com/in/sumer-kumar">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Space+Grotesk:wght@300..700&family=Plus+Jakarta+Sans:wght@300..800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FontAwesome for high-quality icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="system-theme-dark">
+    <!-- Cyber Grid Background Canvas -->
+    <canvas id="kafka-stream-canvas" class="grid-canvas"></canvas>
+
+    <!-- Top Console Navigation Bar -->
+    <header class="console-nav">
+        <div class="nav-left">
+            <div class="status-pulse-container">
+                <span class="status-pulse-dot"></span>
+                <span class="status-pulse-text">SYSTEM STATUS: ACTIVE</span>
+            </div>
+            <span class="nav-divider">|</span>
+            <div class="nav-node-name">NODE://SUMER_KUMAR_V1.0.0</div>
+        </div>
+        <nav class="nav-links">
+            <a href="#metrics" class="nav-item active"><i class="fa-solid fa-gauge-high"></i> Metrics</a>
+            <a href="#experience" class="nav-item"><i class="fa-solid fa-network-wired"></i> Career_Log</a>
+            <a href="#architecture" class="nav-item"><i class="fa-solid fa-diagram-project"></i> Architecture</a>
+            <a href="#skills" class="nav-item"><i class="fa-solid fa-code"></i> API_Registry</a>
+            <a href="#terminal" class="nav-item terminal-btn"><i class="fa-solid fa-terminal"></i> Live_Terminal</a>
+        </nav>
+        <div class="nav-right">
+            <a href="Sumer_Kumar_Resume.pdf" download="Sumer_Kumar_Resume.pdf" class="nav-action-btn"
+                id="download-resume-nav">
+                <i class="fa-solid fa-download"></i> FETCH_RESUME.bin
+            </a>
+        </div>
+    </header>
+
+    <!-- Main System Dashboard Container -->
+    <main class="dashboard-grid">
+
+        <!-- SECTION 1: HERO & CORE TELEMETRY -->
+        <section id="metrics" class="hero-telemetry card-blur col-span-12">
+            <div class="card-header">
+                <div class="header-tag"><i class="fa-solid fa-microchip"></i> ENGINE TELEMETRY</div>
+                <div class="header-controls">
+                    <span class="control-dot red"></span>
+                    <span class="control-dot yellow"></span>
+                    <span class="control-dot green"></span>
+                </div>
+            </div>
+            <div class="hero-content-wrapper">
+                <div class="hero-intro">
+                    <span class="cyber-accent-tag">FINTECH & DISTRIBUTED SYSTEMS ENGINEER</span>
+                    <h1 class="hero-title">Sumer Kumar</h1>
+                    <p class="hero-bio">
+                        Associate Software Engineer at **Nomura Research Institute**. Specializing in architectural
+                        performance tuning, high-throughput microservices handling **10K+ TPS**, and low-latency event
+                        pipelines.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#terminal" class="btn btn-primary"><i class="fa-solid fa-terminal"></i> Query
+                            System</a>
+                        <a href="#experience" class="btn btn-secondary"><i class="fa-solid fa-arrow-down"></i> Inspect
+                            Logs</a>
+                    </div>
+                </div>
+
+                <!-- Live Telemetry Gauges Grid -->
+                <div class="telemetry-grid">
+                    <div class="telemetry-gauge-card" data-metric="tps">
+                        <div class="gauge-header">
+                            <span class="gauge-label">THROUGHPUT</span>
+                            <span class="gauge-status positive">MAX</span>
+                        </div>
+                        <div class="gauge-value-container">
+                            <div class="gauge-number" id="tps-counter">0</div>
+                            <span class="gauge-unit">TPS</span>
+                        </div>
+                        <div class="gauge-chart-bar-bg">
+                            <div class="gauge-chart-bar-fill fill-cyan" style="width: 92%"></div>
+                        </div>
+                        <div class="gauge-footer">4 Services, 99.9% Uptime</div>
+                    </div>
+
+                    <div class="telemetry-gauge-card" data-metric="latency">
+                        <div class="gauge-header">
+                            <span class="gauge-label">p95 LATENCY REDUCTION</span>
+                            <span class="gauge-status positive">OPTIMIZED</span>
+                        </div>
+                        <div class="gauge-value-container">
+                            <div class="gauge-number" id="latency-counter">0</div>
+                            <span class="gauge-unit">%</span>
+                        </div>
+                        <div class="gauge-chart-bar-bg">
+                            <div class="gauge-chart-bar-fill fill-green" style="width: 85%"></div>
+                        </div>
+                        <div class="gauge-footer">PostgreSQL Query Tuning</div>
+                    </div>
+
+                    <div class="telemetry-gauge-card" data-metric="mttd">
+                        <div class="gauge-header">
+                            <span class="gauge-label">MTTD DECREASE</span>
+                            <span class="gauge-status positive">STABLE</span>
+                        </div>
+                        <div class="gauge-value-container">
+                            <div class="gauge-number" id="mttd-counter">0</div>
+                            <span class="gauge-unit">%</span>
+                        </div>
+                        <div class="gauge-chart-bar-bg">
+                            <div class="gauge-chart-bar-fill fill-amber" style="width: 70%"></div>
+                        </div>
+                        <div class="gauge-footer">JUnit, Mockito & Observability</div>
+                    </div>
+
+                    <div class="telemetry-gauge-card" data-metric="uptime">
+                        <div class="gauge-header">
+                            <span class="gauge-label">PIPELINE GAIN</span>
+                            <span class="gauge-status alert">ACTIVE</span>
+                        </div>
+                        <div class="gauge-value-container">
+                            <div class="gauge-number" id="throughput-counter">0</div>
+                            <span class="gauge-unit">%</span>
+                        </div>
+                        <div class="gauge-chart-bar-bg">
+                            <div class="gauge-chart-bar-fill fill-blue" style="width: 80%"></div>
+                        </div>
+                        <div class="gauge-footer">Kafka-based Pipelines</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-footer-ticker">
+                <span class="ticker-title">BROKER STREAM ACTIVE:</span>
+                <div class="ticker-messages" id="ticker-messages">
+                    <span class="ticker-msg"><i class="fa-solid fa-circle-check"></i> Consumer group [trading-ledger]
+                        active</span>
+                    <span class="ticker-msg"><i class="fa-solid fa-bolt"></i> Stream speed offset standard: +20%
+                        throughput verified</span>
+                    <span class="ticker-msg"><i class="fa-solid fa-trophy"></i> Shining Star Award (Q3 2025)
+                        deployed</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: EXPERIENCE / SYSTEM LOGS -->
+        <section id="experience" class="career-experience card-blur col-span-8">
+            <div class="card-header">
+                <div class="header-tag"><i class="fa-solid fa-database"></i> SYSTEM_LOGS / CAREER_PATH</div>
+                <div class="header-status">DB Connected</div>
+            </div>
+            <div class="card-content scrollable-content">
+                <div class="timeline-container">
+
+                    <!-- NRI Associate SE -->
+                    <div class="timeline-node active-node">
+                        <div class="node-badge">
+                            <i class="fa-solid fa-code-branch"></i>
+                        </div>
+                        <div class="node-content">
+                            <div class="node-header">
+                                <div class="node-meta">
+                                    <h3 class="company-title">Nomura Research Institute Financial Technologies</h3>
+                                    <span class="company-location"><i class="fa-solid fa-location-dot"></i> Kolkata,
+                                        India</span>
+                                </div>
+                                <div class="node-time-badge">Jan 2024 – Present</div>
+                            </div>
+                            <div class="role-title">Associate Software Engineer</div>
+                            <ul class="role-bullets">
+                                <li>
+                                    <span class="status-pill success"><i class="fa-solid fa-check"></i> 10K+ TPS</span>
+                                    Delivered 4 high-performance core trading platform services, achieving **99.9%
+                                    uptime** under volatile market traffic.
+                                </li>
+                                <li>
+                                    <span class="status-pill info"><i class="fa-solid fa-circle-nodes"></i> KAFKA</span>
+                                    Engineered reliable Kafka pipelines, strengthening transactional data consistency
+                                    and increasing broker throughput by **20%**.
+                                </li>
+                                <li>
+                                    <span class="status-pill success"><i class="fa-solid fa-chart-line"></i> -15%
+                                        LATENCY</span>
+                                    Optimized indexing structures and complex SQL queries in **PostgreSQL**, cutting p95
+                                    response time latency by **15%**.
+                                </li>
+                                <li>
+                                    <span class="status-pill warning"><i class="fa-solid fa-cloud"></i> CLOUD</span>
+                                    Deconstructed legacy monolithic workloads into modular, cloud-native Spring Boot
+                                    microservices, enhancing CI/CD scaling agility.
+                                </li>
+                                <li>
+                                    <span class="status-pill info"><i class="fa-solid fa-shield-halved"></i>
+                                        QUALITY</span>
+                                    Elevated test coverage (JUnit/Mockito, SonarQube) and centralized logging
+                                    observability pipelines, resulting in a **30% reduction in MTTD**.
+                                </li>
+                                <li>
+                                    <span class="status-pill success"><i class="fa-solid fa-robot"></i> CO-PILOT</span>
+                                    Integrated AI-assisted development tools into testing and PR review lifecycles to
+                                    boost dev velocity and reduce integration bugs.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- NRI Intern -->
+                    <div class="timeline-node">
+                        <div class="node-badge">
+                            <i class="fa-solid fa-terminal"></i>
+                        </div>
+                        <div class="node-content">
+                            <div class="node-header">
+                                <div class="node-meta">
+                                    <h3 class="company-title">Nomura Research Institute Financial Technologies</h3>
+                                    <span class="company-location"><i class="fa-solid fa-location-dot"></i> Kolkata,
+                                        India</span>
+                                </div>
+                                <div class="node-time-badge">Jan 2023 – Dec 2023</div>
+                            </div>
+                            <div class="role-title">Associate Software Engineer Intern</div>
+                            <ul class="role-bullets">
+                                <li>
+                                    <span class="status-pill success"><i class="fa-solid fa-server"></i> 10+
+                                        SERVICES</span>
+                                    Built and deployed robust high-throughput REST API layers serving multiple
+                                    integration nodes with comprehensive schema validation.
+                                </li>
+                                <li>
+                                    <span class="status-pill info"><i class="fa-solid fa-lock"></i> RBAC SECURITY</span>
+                                    Configured secure authentication endpoints utilizing JWT tokens and Spring Security
+                                    with fine-grained role authorization definitions.
+                                </li>
+                                <li>
+                                    <span class="status-pill warning"><i class="fa-solid fa-robot"></i>
+                                        AUTOMATION</span>
+                                    Developed a scalable integration regression framework using Selenium and Java,
+                                    drastically accelerating build cycle release speeds.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- SMIT Education -->
+                    <div class="timeline-node">
+                        <div class="node-badge">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="node-content">
+                            <div class="node-header">
+                                <div class="node-meta">
+                                    <h3 class="company-title">Sikkim Manipal Institute of Technology</h3>
+                                    <span class="company-location"><i class="fa-solid fa-location-dot"></i> Sikkim,
+                                        India</span>
+                                </div>
+                                <div class="node-time-badge">2019 – 2023</div>
+                            </div>
+                            <div class="role-title">B.Tech in Computer Science and Engineering</div>
+                            <ul class="role-bullets">
+                                <li><strong>GPA Score:</strong> 8.9 / 10.0</li>
+                                <li><strong>Core Subjects:</strong> Algorithms, Operating Systems, Computer Networks,
+                                    Database Systems.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: SYSTEM STATS & METRICS -->
+        <section class="side-info col-span-4 flex-column">
+
+            <!-- Quick Contact Console -->
+            <div class="contact-card card-blur flex-grow">
+                <div class="card-header">
+                    <div class="header-tag"><i class="fa-solid fa-paper-plane"></i> CONNECTION_DESPATCH</div>
+                </div>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <span class="contact-label"><i class="fa-solid fa-envelope"></i> EMAIL:</span>
+                        <a href="mailto:sumerkumar641@gmail.com" class="contact-value">sumerkumar641@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label"><i class="fa-solid fa-phone"></i> PHONE:</span>
+                        <a href="tel:+918210597901" class="contact-value">+91 8210597901</a>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label"><i class="fa-solid fa-map-marker-alt"></i> ADDR:</span>
+                        <span class="contact-value">Kolkata, WB, India</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label"><i class="fa-solid fa-trophy"></i> HONORS:</span>
+                        <span class="contact-value text-glow-amber">Shining Star Award (Q3 2025)</span>
+                    </div>
+                </div>
+                <div class="social-grid">
+                    <a href="https://linkedin.com/in/sumerkumar" target="_blank" class="social-btn linkedin-btn"
+                        id="linkedin-link">
+                        <i class="fa-brands fa-linkedin"></i> LINKEDIN
+                    </a>
+                    <a href="mailto:sumerkumar641@gmail.com" class="social-btn email-btn" id="email-link">
+                        <i class="fa-solid fa-envelope-open-text"></i> PING_MAIL
+                    </a>
+                </div>
+            </div>
+
+            <!-- Awards / System Diagnostics -->
+            <div class="diagnostics-card card-blur margin-top">
+                <div class="card-header">
+                    <div class="header-tag"><i class="fa-solid fa-heart-pulse"></i> DIAGNOSTIC_SYSTEM</div>
+                </div>
+                <div class="diagnostic-list">
+                    <div class="diagnostic-row">
+                        <span>JVM Status:</span>
+                        <span class="badge badge-success">OK / 17-HOTSPOT</span>
+                    </div>
+                    <div class="diagnostic-row">
+                        <span>Broker Connection:</span>
+                        <span class="badge badge-success">Kafka Active</span>
+                    </div>
+                    <div class="diagnostic-row">
+                        <span>Spring Core:</span>
+                        <span class="badge badge-success">READY</span>
+                    </div>
+                    <div class="diagnostic-row flex-column align-items-start">
+                        <span class="margin-bottom-small">System Performance Contribution:</span>
+                        <p class="diagnostic-quote">
+                            "Awarded NRI <strong>Shining Star Award (Q3 2025)</strong> for exemplary architectural
+                            engineering, high-throughput service delivery, and team mentorship."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: INTERACTIVE SYSTEM ARCHITECTURE VISUALIZER -->
+        <section id="architecture" class="architecture-explorer card-blur col-span-12">
+            <div class="card-header">
+                <div class="header-tag"><i class="fa-solid fa-diagram-project"></i> ACTIVE SYSTEM ARCHITECTURE:
+                    HIGH-CONCURRENCY BANKING ENGINE</div>
+                <span class="system-interactive-hint"><i class="fa-solid fa-circle-info"></i> Click any node to read
+                    active specifications</span>
+            </div>
+            <div class="arch-wrapper">
+
+                <!-- SVG-based High-performance Grid Flow -->
+                <div class="arch-nodes-grid">
+                    <!-- Node 1: Client -->
+                    <div class="arch-node-box" id="node-react" data-node="react">
+                        <div class="arch-icon"><i class="fa-brands fa-react text-blue"></i></div>
+                        <div class="arch-title">React UI Portal</div>
+                        <div class="arch-status-sub">State Managed</div>
+                        <div class="pulse-ring"></div>
+                    </div>
+
+                    <!-- Connection Line Arrow 1 -->
+                    <div class="arch-connector-arrow">
+                        <i class="fa-solid fa-arrow-right"></i>
+                        <span class="connector-label">HTTPS / REST</span>
+                    </div>
+
+                    <!-- Node 2: Gateway / Spring Boot -->
+                    <div class="arch-node-box" id="node-spring" data-node="spring">
+                        <div class="arch-icon"><i class="fa-solid fa-leaf text-green"></i></div>
+                        <div class="arch-title">Spring Boot Engine</div>
+                        <div class="arch-status-sub">High-Concurrency API</div>
+                        <div class="pulse-ring"></div>
+                    </div>
+
+                    <!-- Connection Line Arrow 2 -->
+                    <div class="arch-connector-arrow">
+                        <i class="fa-solid fa-arrow-right"></i>
+                        <span class="connector-label">Publish (T>100ms)</span>
+                    </div>
+
+                    <!-- Node 3: Message Broker (Kafka) -->
+                    <div class="arch-node-box" id="node-kafka" data-node="kafka">
+                        <div class="arch-icon"><i class="fa-solid fa-circle-nodes text-cyan"></i></div>
+                        <div class="arch-title">Apache Kafka Event Broker</div>
+                        <div class="arch-status-sub">Replicated Log Streams</div>
+                        <div class="pulse-ring"></div>
+                    </div>
+
+                    <!-- Connection Line Arrow 3 -->
+                    <div class="arch-connector-arrow">
+                        <i class="fa-solid fa-arrow-right"></i>
+                        <span class="connector-label">Subscribe</span>
+                    </div>
+
+                    <!-- Node 4: Cache & Persistence -->
+                    <div class="arch-node-box" id="node-db" data-node="db">
+                        <div class="arch-icon"><i class="fa-solid fa-cubes text-red"></i></div>
+                        <div class="arch-title">Redis & MySQL Cluster</div>
+                        <div class="arch-status-sub">Optimistic / Pessimistic Locking</div>
+                        <div class="pulse-ring"></div>
+                    </div>
+                </div>
+
+                <!-- Interactive Details Overlay -->
+                <div class="arch-details-display" id="arch-details-panel">
+                    <div class="display-default-msg" id="arch-default-msg">
+                        <i class="fa-solid fa-hand-pointer animate-bounce"></i>
+                        <h4>Select an architecture node to inspect its technical design.</h4>
+                        <p>This layout outlines Sumer's custom High-Concurrency Distributed Ledger transaction system
+                            designed for high concurrency with extreme reliability.</p>
+                    </div>
+                    <div class="display-node-info hidden" id="arch-node-details">
+                        <span class="node-details-pill" id="details-node-type">TECH SPEC</span>
+                        <h4 class="node-details-title" id="details-title">Node Title</h4>
+                        <p class="node-details-desc" id="details-desc">Node Description</p>
+                        <div class="node-details-metrics" id="details-metrics">
+                            <!-- Injected by JS -->
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 5: SKILLS REGISTRY (API STRUCTURE) -->
+        <section id="skills" class="skills-registry card-blur col-span-12">
+            <div class="card-header">
+                <div class="header-tag"><i class="fa-solid fa-code"></i> API_REGISTRY: CORE_CAPABILITIES</div>
+                <div class="registry-tabs" id="skills-filter-tabs">
+                    <button class="filter-tab active" data-filter="all">All_Modules</button>
+                    <button class="filter-tab" data-filter="backend">Backend_&_APIs</button>
+                    <button class="filter-tab" data-filter="languages">Languages</button>
+                    <button class="filter-tab" data-filter="database">Databases_&_Cloud</button>
+                    <button class="filter-tab" data-filter="practices">Architectural_Practices</button>
+                </div>
+            </div>
+            <div class="skills-grid" id="skills-items-container">
+
+                <!-- Category 1: Languages -->
+                <div class="skill-badge-item" data-category="languages">
+                    <span class="skill-icon"><i class="fa-brands fa-java text-orange"></i></span>
+                    <span class="skill-name">Java 11/17/21</span>
+                    <span class="skill-level">Expert</span>
+                </div>
+                <div class="skill-badge-item" data-category="languages">
+                    <span class="skill-icon"><i class="fa-brands fa-js text-yellow"></i></span>
+                    <span class="skill-name">JavaScript (ES6+)</span>
+                    <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-badge-item" data-category="languages">
+                    <span class="skill-icon"><i class="fa-solid fa-database text-cyan"></i></span>
+                    <span class="skill-name">SQL</span>
+                    <span class="skill-level">Expert</span>
+                </div>
+                <div class="skill-badge-item" data-category="languages">
+                    <span class="skill-icon"><i class="fa-solid fa-laptop-code text-blue"></i></span>
+                    <span class="skill-name">C++</span>
+                    <span class="skill-level">Intermediate</span>
+                </div>
+
+                <!-- Category 2: Backend & APIs -->
+                <div class="skill-badge-item" data-category="backend">
+                    <span class="skill-icon"><i class="fa-solid fa-leaf text-green"></i></span>
+                    <span class="skill-name">Spring Boot</span>
+                    <span class="skill-level">Expert</span>
+                </div>
+                <div class="skill-badge-item" data-category="backend">
+                    <span class="skill-icon"><i class="fa-solid fa-shield-halved text-blue"></i></span>
+                    <span class="skill-name">Spring Security</span>
+                    <span class="skill-level">Expert</span>
+                </div>
+                <div class="skill-badge-item" data-category="backend">
+                    <span class="skill-icon"><i class="fa-solid fa-route text-cyan"></i></span>
+                    <span class="skill-name">REST APIs</span>
+                    <span class="skill-level">Expert</span>
+                </div>
+                <div class="skill-badge-item" data-category="backend">
+                    <span class="skill-icon"><i class="fa-solid fa-circle-nodes text-purple"></i></span>
+                    <span class="skill-name">Apache Kafka</span>
+                    <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-badge-item" data-category="backend">
+                    <span class="skill-icon"><i class="fa-solid fa-arrows-spin text-green"></i></span>
+                    <span class="skill-name">gRPC</span>
+                    <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-badge-item" data-category="backend">
+                    <span class="skill-icon"><i class="fa-solid fa-bolt text-red"></i></span>
+                    <span class="skill-name">Redis Caching</span>
+                    <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-badge-item" data-category="backend">
+                    <span class="skill-icon"><i class="fa-solid fa-link text-blue"></i></span>
+                    <span class="skill-name">Hibernate / JPA</span>
+                    <span class="skill-level">Expert</span>
+                </div>
+
+                <!-- Category 3: Databases & Cloud -->
+                <div class="skill-badge-item" data-category="database">
+                    <span class="skill-icon"><i class="fa-solid fa-database text-cyan"></i></span>
+                    <span class="skill-name">PostgreSQL</span>
+                    <span class="skill-level">Expert</span>
+                </div>
+                <div class="skill-badge-item" data-category="database">
+                    <span class="skill-icon"><i class="fa-solid fa-database text-orange"></i></span>
+                    <span class="skill-name">MySQL</span>
+                    <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-badge-item" data-category="database">
+                    <span class="skill-icon"><i class="fa-solid fa-leaf text-green"></i></span>
+                    <span class="skill-name">MongoDB</span>
+                    <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-badge-item" data-category="database">
+                    <span class="skill-icon"><i class="fa-brands fa-docker text-blue"></i></span>
+                    <span class="skill-name">Docker</span>
+                    <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-badge-item" data-category="database">
+                    <span class="skill-icon"><i class="fa-brands fa-microsoft text-cyan"></i></span>
+                    <span class="skill-name">Azure Cloud</span>
+                    <span class="skill-level">Intermediate</span>
+                </div>
+
+                <!-- Category 4: Practices -->
+                <div class="skill-badge-item" data-category="practices">
+                    <span class="skill-icon"><i class="fa-solid fa-sitemap text-blue"></i></span>
+                    <span class="skill-name">System Design</span>
+                    <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-badge-item" data-category="practices">
+                    <span class="skill-icon"><i class="fa-solid fa-flask text-pink"></i></span>
+                    <span class="skill-name">TDD (Test-Driven)</span>
+                    <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-badge-item" data-category="practices">
+                    <span class="skill-icon"><i class="fa-solid fa-infinity text-green"></i></span>
+                    <span class="skill-name">CI/CD (GitHub Actions)</span>
+                    <span class="skill-level">Advanced</span>
+                </div>
+                <div class="skill-badge-item" data-category="practices">
+                    <span class="skill-icon"><i class="fa-solid fa-bug-slash text-red"></i></span>
+                    <span class="skill-name">SonarQube / Quality Gate</span>
+                    <span class="skill-level">Expert</span>
+                </div>
+                <div class="skill-badge-item" data-category="practices">
+                    <span class="skill-icon"><i class="fa-solid fa-users text-cyan"></i></span>
+                    <span class="skill-name">Agile Methodologies</span>
+                    <span class="skill-level">Advanced</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 6: INTERACTIVE API TERMINAL PLAYGROUND -->
+        <section id="terminal" class="interactive-terminal card-blur col-span-12">
+            <div class="card-header">
+                <div class="header-tag"><i class="fa-solid fa-terminal"></i> LIVE TERMINAL CONSOLE & API PLAYGROUND
+                </div>
+                <div class="console-actions">
+                    <button class="terminal-action-btn" id="terminal-clear"><i class="fa-solid fa-eraser"></i>
+                        Clear</button>
+                    <span class="divider">|</span>
+                    <span class="terminal-connection-speed">PING: 8ms</span>
+                </div>
+            </div>
+            <div class="terminal-wrapper">
+
+                <!-- Left Hand Shortcut Commands -->
+                <div class="terminal-shortcuts">
+                    <div class="shortcut-desc"><i class="fa-solid fa-code-fork"></i> Choose a payload GET request or
+                        type inside the console below:</div>
+                    <div class="shortcut-buttons">
+                        <button class="api-endpoint-btn" data-cmd="GET /api/profile"><span class="method">GET</span>
+                            /profile</button>
+                        <button class="api-endpoint-btn" data-cmd="GET /api/skills"><span class="method">GET</span>
+                            /skills</button>
+                        <button class="api-endpoint-btn" data-cmd="GET /api/experience"><span class="method">GET</span>
+                            /experience</button>
+                        <button class="api-endpoint-btn" data-cmd="GET /api/achievements"><span
+                                class="method">GET</span> /achievements</button>
+                        <button class="api-endpoint-btn" data-cmd="GET /api/banking-ledger"><span
+                                class="method">GET</span> /banking-ledger</button>
+                        <button class="api-endpoint-btn" data-cmd="help"><span class="cmd-run">RUN</span> help</button>
+                    </div>
+                </div>
+
+                <!-- Actual Interactive Terminal Display -->
+                <div class="terminal-console-body">
+                    <div class="terminal-output" id="terminal-output-container">
+                        <div class="terminal-line"><span class="term-time">[11:50:36]</span> SumerKumar-OS v1.0.0
+                            initializing...</div>
+                        <div class="terminal-line"><span class="term-time">[11:50:37]</span> Status: <span
+                                class="term-status-ok">ONLINE</span>. Type 'help' to inspect available system queries.
+                        </div>
+                    </div>
+                    <div class="terminal-input-row">
+                        <span class="terminal-prompt">guest@sumer-kumar:~#</span>
+                        <input type="text" id="terminal-user-input" class="terminal-input"
+                            placeholder="Type a command (e.g. 'help', 'GET /api/profile') and press Enter..."
+                            autocomplete="off" autofocus>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Bottom System Status Bar / Footer -->
+    <footer class="system-footer">
+        <div class="footer-left">
+            <span>© 2026 Sumer Kumar. Designed and Engineered with extreme performance parameters.</span>
+        </div>
+        <div class="footer-right">
+            <span><i class="fa-solid fa-heart-pulse"></i> Latency: 12ms</span>
+            <span>Uptime: 99.99%</span>
+            <span>OS: Ubuntu 22.04 LTS (HotSpot VM)</span>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="app.js"></script>
+</body>
+
+</html>
