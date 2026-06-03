@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sumer Kumar | Premium Backend Developer Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Sumer Kumar, Associate Software Engineer at Nomura. Specializing in high-performance fintech backends, Java, Spring Boot, event-driven microservices, Kafka pipelines, and PostgreSQL indexing.">
+
+  <!-- Modern Typography (Outfit for Headings, Inter for Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Premium Styling (Shared stylesheet) -->
+  <script type="module" crossorigin src="./assets/index-C7f4Pc7v.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-K4AeSlkF.css">
+</head>
+
+<body class="theme-sage">
+
+  <!-- SVG Sprite for Icons -->
+  <svg style="display: none;">
+    <symbol id="icon-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" />
+    </symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+      <circle cx="4" cy="4" r="2" />
+    </symbol>
+    <symbol id="icon-email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+      <polyline points="22,6 12,13 2,6" />
+    </symbol>
+    <symbol id="icon-map" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+      <circle cx="12" cy="10" r="3" />
+    </symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <polygon
+        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+    </symbol>
+    <symbol id="icon-cpu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <rect x="4" y="4" width="16" height="16" rx="2" ry="2" />
+      <rect x="9" y="9" width="6" height="6" />
+      <line x1="9" y1="1" x2="9" y2="4" />
+      <line x1="15" y1="1" x2="15" y2="4" />
+      <line x1="9" y1="20" x2="9" y2="23" />
+      <line x1="15" y1="20" x2="15" y2="23" />
+      <line x1="20" y1="9" x2="23" y2="9" />
+      <line x1="20" y1="15" x2="23" y2="15" />
+      <line x1="1" y1="9" x2="4" y2="9" />
+      <line x1="1" y1="15" x2="4" y2="15" />
+    </symbol>
+    <symbol id="icon-network" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <rect x="16" y="16" width="6" height="6" rx="1" />
+      <rect x="2" y="16" width="6" height="6" rx="1" />
+      <rect x="9" y="2" width="6" height="6" rx="1" />
+      <path d="M12 8v8M5 16v-4h14v4" />
+    </symbol>
+    <symbol id="icon-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <ellipse cx="12" cy="5" rx="9" ry="3" />
+      <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+      <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3" />
+    </symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+    </symbol>
+  </svg>
+
+  <!-- Sticky Header -->
+  <header id="main-header" class="header">
+    <div class="header-container">
+      <div class="logo">
+        <span class="logo-name">Sumer Kumar</span>
+        <span class="logo-title">Backend Systems Engineer</span>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#system-lab" class="nav-link">System Lab</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Palette Selector -->
+        <div class="palette-picker" id="palette-picker">
+          <button class="palette-btn" title="Choose color tone" aria-label="Select Palette">
+            <span class="color-dot current-color"></span>
+            <span class="palette-label">Sage</span>
+          </button>
+          <div class="palette-dropdown" id="palette-dropdown">
+            <button class="dropdown-item active" data-theme="theme-sage" style="--accent-preview: #5f7055;">
+              <span class="color-dot" style="background: #5f7055;"></span> Sage Green
+            </button>
+            <button class="dropdown-item" data-theme="theme-terracotta" style="--accent-preview: #c67a5c;">
+              <span class="color-dot" style="background: #c67a5c;"></span> Terracotta
+            </button>
+            <button class="dropdown-item" data-theme="theme-ocean" style="--accent-preview: #5b7282;">
+              <span class="color-dot" style="background: #5b7282;"></span> Ocean Slate
+            </button>
+            <button class="dropdown-item" data-theme="theme-oatmeal" style="--accent-preview: #8c8070;">
+              <span class="color-dot" style="background: #8c8070;"></span> Warm Oatmeal
+            </button>
+          </div>
+        </div>
+
+        <!-- Tour Button -->
+        <button class="btn btn-secondary btn-sm" id="btn-start-tour" style="padding: 6px 12px; font-size: 0.82rem;">Guide Tour</button>
+
+        <a href="Sumer_Kumar_Resume.pdf" download class="btn btn-secondary btn-icon" id="download-cv-btn" style="padding: 6px 12px; font-size: 0.82rem; display: inline-flex;">
+          <svg class="icon"><use href="#icon-download"/></svg>
+          <span>Resume</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / About Section -->
+    <section id="about" class="hero-section">
+      <div class="section-container hero-container">
+        <div class="hero-content">
+          <div class="badge-container">
+            <span class="hero-badge">Nomura • Associate Software Engineer</span>
+          </div>
+          <h1 class="hero-headline">
+            I design distributed backend architectures that handle 10K+ TPS, and write code that never fails.
+          </h1>
+          <p class="hero-paragraph">
+            I am a software engineer specialized in building scalable, concurrent backend systems in the fintech domain.
+            By leveraging Java, Spring Boot, event-driven microservices, and PostgreSQL optimizations, I help enterprise
+            organizations
+            develop low-latency systems that process heavy financial workloads with 99.9% uptime and bulletproof
+            reliability.
+          </p>
+
+          <div class="quick-stats-grid">
+            <div class="stat-card"
+              onclick="document.querySelector('[data-tab=kafka]').click(); document.getElementById('system-lab').scrollIntoView({behavior: 'smooth'});">
+              <span class="stat-value">10K+</span>
+              <span class="stat-label">Transactions Per Second</span>
+              <span class="stat-detail">Processed via Spring Boot microservices</span>
+            </div>
+            <div class="stat-card"
+              onclick="document.querySelector('[data-tab=sql]').click(); document.getElementById('system-lab').scrollIntoView({behavior: 'smooth'});">
+              <span class="stat-value">-15%</span>
+              <span class="stat-label">p95 Latency Reduction</span>
+              <span class="stat-detail">Query optimization & index tuning</span>
+            </div>
+            <div class="stat-card"
+              onclick="document.querySelector('[data-tab=concurrency]').click(); document.getElementById('system-lab').scrollIntoView({behavior: 'smooth'});">
+              <span class="stat-value">20%</span>
+              <span class="stat-label">Throughput Boost</span>
+              <span class="stat-detail">Kafka event pipelines & partitions</span>
+            </div>
+          </div>
+
+          <div class="hero-actions-group">
+            <a href="#system-lab" class="btn btn-primary">Enter Systems Lab</a>
+            <a href="mailto:sumerkumar641@gmail.com" class="btn btn-tertiary">
+              <svg class="icon">
+                <use href="#icon-email" />
+              </svg>
+              <span>Email Sumer</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="organic-frame">
+            <div class="code-art-header">
+              <span class="dot-red"></span>
+              <span class="dot-yellow"></span>
+              <span class="dot-green"></span>
+              <span class="code-title">systems_architecture.java</span>
+            </div>
+            <pre class="code-art-body"><code><span class="c-key">public class</span> BankingEngine {
+  <span class="c-key">private final</span> KafkaTemplate kafkaPipeline;
+  <span class="c-key">private final</span> AccountRepository db;
+
+  <span class="c-comment">// Handled 10K+ TPS with 99.9% Uptime</span>
+  <span class="c-key">public</span> TransactionResult process(<span class="c-key">final</span> Txn t) {
+    db.acquirePessimisticLock(t.getAccountId());
+    <span class="c-key">boolean</span> valid = db.validateBalance(t);
+    <span class="c-key">if</span> (valid) {
+      db.deduct(t);
+      kafkaPipeline.send(<span class="c-val">"txn-topic"</span>, t);
+      <span class="c-key">return</span> TransactionResult.SUCCESS;
+    }
+    <span class="c-key">return</span> TransactionResult.INSUFFICIENT_FUNDS;
+  }
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The System Lab Section -->
+    <section id="system-lab" class="ui-lab-section">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">Event pipelines, DB indexes & Concurrency Lockings</span>
+          <h2 class="section-title">The Systems Engineering Lab</h2>
+          <p class="section-desc">
+            Explore live backend simulations demonstrating distributed pipeline scaling, concurrency resolution, and
+            index lookup costs. Adjust parameters on the fly to inspect CPU, latency, and data consistency metrics.
+          </p>
+        </div>
+
+        <!-- Lab App Container (VS Code / Dashboard Style Sidebar Layout) -->
+        <div class="lab-app-container">
+          <!-- Tab Controls -->
+          <div class="lab-tabs">
+            <button class="lab-tab active" data-tab="kafka">
+              <svg class="tab-icon">
+                <use href="#icon-network" />
+              </svg>
+              <span>Kafka Event Pipeline</span>
+            </button>
+            <button class="lab-tab" data-tab="sql">
+              <svg class="tab-icon">
+                <use href="#icon-database" />
+              </svg>
+              <span>SQL Query Indexing</span>
+            </button>
+            <button class="lab-tab" data-tab="concurrency">
+              <svg class="tab-icon">
+                <use href="#icon-cpu" />
+              </svg>
+              <span>Concurrency & Locking</span>
+            </button>
+            <button class="lab-tab" data-tab="breaker">
+              <svg class="tab-icon">
+                <use href="#icon-shield" />
+              </svg>
+              <span>Circuit Breaker Gateway</span>
+            </button>
+          </div>
+
+          <!-- Tab Contents -->
+          <div class="lab-viewport">
+
+            <!-- Tab 1: Kafka Event Pipeline -->
+            <div class="lab-content active" id="lab-kafka">
+              <div class="lab-grid-layout">
+                <div class="lab-description">
+                  <h3>Kafka Throughput & Pipeline Scaling</h3>
+                  <p>
+                    Event-driven architectures require careful partitioning and consumer group mapping. Adding consumer
+                    threads reduces message lag, but only if partitions are scaled to match.
+                  </p>
+                  <p class="human-touch-note">
+                    <strong>Real Impact:</strong> Scaling Kafka pipelines at Nomura led to a 20% throughput boost in
+                    processing high-density transaction streams from remote market feeds.
+                  </p>
+
+                  <div class="control-box">
+                    <label class="control-label">Partitions Count</label>
+                    <div class="toggle-group" id="kafka-partitions-toggle">
+                      <button class="toggle-btn" data-val="1">1</button>
+                      <button class="toggle-btn" data-val="2">2</button>
+                      <button class="toggle-btn active" data-val="4">4</button>
+                    </div>
+                  </div>
+
+                  <div class="control-box">
+                    <label class="control-label">Consumer Threads</label>
+                    <div class="toggle-group" id="kafka-consumers-toggle">
+                      <button class="toggle-btn" data-val="1">1</button>
+                      <button class="toggle-btn" data-val="2">2</button>
+                      <button class="toggle-btn active" data-val="4">4</button>
+                    </div>
+                  </div>
+
+                  <div class="metrics-panel">
+                    <div class="metric">
+                      <span class="m-val" id="metric-kafka-tps">850 TPS</span>
+                      <span class="m-lbl">Current Throughput</span>
+                    </div>
+                    <div class="metric">
+                      <span class="m-val" id="metric-kafka-lag">12 ms</span>
+                      <span class="m-lbl">Avg Message Lag</span>
+                    </div>
+                    <div class="metric text-highlight">
+                      <span class="m-val" id="metric-kafka-status">Optimal</span>
+                      <span class="m-lbl">Queue Balance</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="lab-playground kafka-playground-area">
+                  <div class="kafka-visual-box">
+                    <div class="producer-node">
+                      <span>Producers</span>
+                    </div>
+
+                    <div class="partition-lanes" id="partition-lanes">
+                      <!-- Lanes populated by JS -->
+                    </div>
+
+                    <div class="consumers-box" id="consumers-box">
+                      <!-- Consumers populated by JS -->
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 2: SQL Query Indexing -->
+            <div class="lab-content" id="lab-sql">
+              <div class="lab-grid-layout">
+                <div class="lab-description">
+                  <h3>B-Tree Indexing vs Sequential Scan</h3>
+                  <p>
+                    Searching a database table containing 1,000,000 transaction rows without an index forces the query
+                    engine to scan every single data block from disk (Sequential Scan). An index allows O(log N) binary
+                    traversals.
+                  </p>
+                  <p class="human-touch-note">
+                    <strong>Real Impact:</strong> Optimizing SQL queries and caching plans cut p95 latency by 15% on
+                    high-frequency trading API endpoints.
+                  </p>
+
+                  <div class="control-box">
+                    <label class="control-label">Database Index Type</label>
+                    <div class="toggle-group" id="sql-index-toggle">
+                      <button class="toggle-btn active" id="btn-sql-index">Index Scan (B-Tree)</button>
+                      <button class="toggle-btn" id="btn-sql-noindex">No Index (Sequential Scan)</button>
+                    </div>
+                  </div>
+
+                  <div class="metrics-panel">
+                    <div class="metric">
+                      <span class="m-val" id="metric-sql-time">2.1 ms</span>
+                      <span class="m-lbl">Execution Latency</span>
+                    </div>
+                    <div class="metric">
+                      <span class="m-val" id="metric-sql-rows">42 rows</span>
+                      <span class="m-lbl">Data Blocks Read</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="lab-playground sql-playground-area">
+                  <div class="db-explain-output">
+                    <div class="explain-title">EXPLAIN ANALYZE result:</div>
+                    <pre class="explain-body" id="sql-explain-text">Loading plan...</pre>
+                  </div>
+
+                  <div class="db-visual-grid" id="db-visual-grid">
+                    <!-- DB search visual progress -->
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 3: Concurrency & Locking -->
+            <div class="lab-content" id="lab-concurrency">
+              <div class="lab-grid-layout">
+                <div class="lab-description">
+                  <h3>Deduction Concurrency Locking</h3>
+                  <p>
+                    When two threads attempt to deduct money from the same account balance simultaneously, a race
+                    condition can cause double spending. We use locking to guarantee balance consistency.
+                  </p>
+                  <p class="human-touch-note">
+                    <strong>Real Impact:</strong> Designed Spring Boot transactions with pessimistic write locking,
+                    handling simultaneous balance updates for 100+ concurrent requests under sub-100ms.
+                  </p>
+
+                  <div class="control-box">
+                    <label class="control-label">Transaction Lock Mode</label>
+                    <div class="toggle-group" id="lock-toggle">
+                      <button class="toggle-btn" id="btn-lock-none">No Lock (Buggy)</button>
+                      <button class="toggle-btn active" id="btn-lock-optimistic">Optimistic Lock</button>
+                      <button class="toggle-btn" id="btn-lock-pessimistic">Pessimistic Lock</button>
+                    </div>
+                  </div>
+
+                  <div class="state-controls">
+                    <button class="btn btn-secondary btn-sm" id="btn-concurrency-deduct">Execute Concurrent Deducts
+                      ($100 x 2)</button>
+                  </div>
+
+                  <div class="metrics-panel">
+                    <div class="metric">
+                      <span class="m-val" id="metric-lock-balance">$150</span>
+                      <span class="m-lbl">Account Balance</span>
+                    </div>
+                    <div class="metric">
+                      <span class="m-val" id="metric-lock-success">0 / 0</span>
+                      <span class="m-lbl">Deduction Success Rate</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="lab-playground lock-playground-area">
+                  <div class="concurrency-timeline" id="concurrency-timeline">
+                    <!-- Logs of transactions executed concurrent -->
+                  </div>
+                  <div class="concurrency-nodes-grid">
+                    <div class="concurrency-node" id="c-node-t1">
+                      <span class="node-num">T1</span>
+                      <span class="node-action">Idle</span>
+                    </div>
+                    <div class="concurrency-node" id="c-node-t2">
+                      <span class="node-num">T2</span>
+                      <span class="node-action">Idle</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 4: Circuit Breaker Gateway -->
+            <div class="lab-content" id="lab-breaker">
+              <div class="lab-grid-layout">
+                <div class="lab-description">
+                  <h3>Resilience4j Circuit Breaker Gateway</h3>
+                  <p>
+                    When downstream microservices fail or time out, a gateway must immediately trigger fallback
+                    behaviors (Open state) to prevent resources from locking and freezing the gateway.
+                  </p>
+                  <p class="human-touch-note">
+                    <strong>Real Impact:</strong> Integrating circuit breaker patterns with Resilience4j ensures the
+                    core trading platform remains operational, gracefully serving fallback defaults when downstream
+                    settlement services drop.
+                  </p>
+
+                  <div class="control-box">
+                    <label class="control-label">Downstream Failure Rate (%)</label>
+                    <div class="slider-container" style="padding-top: 10px;">
+                      <input type="range" id="breaker-failure-slider" min="0" max="100" value="10" class="form-input"
+                        style="cursor: pointer; padding: 0;">
+                      <div class="slider-labels"
+                        style="display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--text-muted);">
+                        <span>0%</span>
+                        <span id="label-failure-val" style="font-weight: bold; color: var(--text-main);">10%</span>
+                        <span>100%</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="state-controls" style="display: flex; gap: 8px;">
+                    <button class="btn btn-secondary btn-sm" id="btn-breaker-ping">Send API Request</button>
+                    <button class="btn btn-secondary btn-sm btn-tertiary" id="btn-breaker-reset">Reset Circuit</button>
+                  </div>
+
+                  <div class="metrics-panel">
+                    <div class="metric">
+                      <span class="m-val" id="metric-breaker-state">CLOSED</span>
+                      <span class="m-lbl">Circuit State</span>
+                    </div>
+                    <div class="metric">
+                      <span class="m-val" id="metric-breaker-fallback">0%</span>
+                      <span class="m-lbl">Fallback Response %</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="lab-playground breaker-playground-area">
+                  <div class="breaker-diagram">
+                    <div class="gateway-api">
+                      <span>API Gateway</span>
+                    </div>
+                    <div class="breaker-gate closed" id="breaker-gate">
+                      <div class="gate-status-light"></div>
+                      <span id="breaker-gate-label">Gate Closed</span>
+                    </div>
+                    <div class="downstream-service">
+                      <span>Downstream API</span>
+                      <span id="downstream-latency-lbl">80ms latency</span>
+                    </div>
+                  </div>
+                  <div class="breaker-logs" id="breaker-logs">
+                    <!-- Logs of api calls -->
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Timeline Section -->
+    <section id="experience" class="timeline-section">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">My Professional Narrative</span>
+          <h2 class="section-title">Experience & Journey</h2>
+          <p class="section-desc">
+            A look at my roles and key backend engineering challenges, outlining the scale, architectural answers, and
+            measurable organizational impacts.
+          </p>
+        </div>
+
+        <div class="timeline-container">
+
+          <!-- Node 1: Nomura ASE -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div class="timeline-meta">
+                  <span class="timeline-company">Nomura Research Institute FT</span>
+                  <span class="timeline-period">Jan 2024 – Present</span>
+                </div>
+                <h3 class="timeline-role">Associate Software Engineer</h3>
+                <span class="timeline-location"><svg class="icon-inline">
+                    <use href="#icon-map" />
+                  </svg> Kolkata, India</span>
+              </div>
+
+              <div class="timeline-details">
+                <p>
+                  Specializing in designing and maintaining low-latency backend systems. Delivering distributed
+                  microservice architectures for transaction and trading processing.
+                </p>
+                <div class="timeline-highlights">
+                  <div class="highlight-block">
+                    <span class="block-title">The Challenge</span>
+                    <p>Trading platform experiencing data reliability bottlenecks and thread starvation in transaction
+                      ingestion logs under concurrent user peak traffic.</p>
+                  </div>
+                  <div class="highlight-block">
+                    <span class="block-title">The Solution</span>
+                    <p>Designed and delivered 4 high-throughput services using Spring Boot and Java. Built Kafka event
+                      pipelines to decouple ingestion, and tuned slow PostgreSQL query patterns with composite index
+                      lookups.</p>
+                  </div>
+                  <div class="highlight-block accent">
+                    <span class="block-title">The Impact</span>
+                    <p>Successfully processed 10K+ TPS with 99.9% uptime. Improved pipeline throughput by 20%, reduced
+                      query latency (p95) by 15%, and cut mean time to detection (MTTD) by 30% using SonarQube quality
+                      gates and logging pipelines.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Node 2: Nomura Intern -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div class="timeline-meta">
+                  <span class="timeline-company">Nomura Research Institute FT</span>
+                  <span class="timeline-period">Jan 2023 – Dec 2023</span>
+                </div>
+                <h3 class="timeline-role">Associate Software Engineer Intern</h3>
+                <span class="timeline-location"><svg class="icon-inline">
+                    <use href="#icon-map" />
+                  </svg> Kolkata, India</span>
+              </div>
+
+              <div class="timeline-details">
+                <p>
+                  Built high-throughput REST APIs and established UI automation workflows for deployment testing.
+                </p>
+                <div class="timeline-highlights">
+                  <div class="highlight-block">
+                    <span class="block-title">The Challenge</span>
+                    <p>Endpoint security weaknesses across different user profiles and slow regression testing cycles
+                      during software release schedules.</p>
+                  </div>
+                  <div class="highlight-block">
+                    <span class="block-title">The Solution</span>
+                    <p>Implemented role-based access control (RBAC) using JWT and Spring Security across 10+ core
+                      backend services. Developed a Selenium+Java regression test suite.</p>
+                  </div>
+                  <div class="highlight-block accent">
+                    <span class="block-title">The Impact</span>
+                    <p>Secured endpoints for 5+ discrete user roles. Standardized REST exception handlers. The UI
+                      automation framework significantly decreased release validation time.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Node 3: Projects Featured -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div class="timeline-meta">
+                  <span class="timeline-company">Personal Engineering Project</span>
+                  <span class="timeline-period">Banking Engine System</span>
+                </div>
+                <h3 class="timeline-role">High-Concurrency Distributed Ledger</h3>
+              </div>
+              <div class="timeline-details">
+                <p>
+                  Developed a high-performance transaction processing engine engineered for strict financial ledger
+                  auditing.
+                </p>
+                <div class="timeline-highlights">
+                  <div class="highlight-block">
+                    <span class="block-title">Details & Tech Stack</span>
+                    <p>Built with Java, Spring Boot, Apache Kafka, MySQL, Redis, Resilience4j, and React. Handles 100+
+                      concurrent requests under sub-100ms latency.</p>
+                  </div>
+                  <div class="highlight-block accent">
+                    <span class="block-title">Architectural Features</span>
+                    <p>Applied optimistic and pessimistic locking patterns to ensure ledger balance integrity. Deployed
+                      Kafka pipelines for audit reconciliations, and resilience circuit breakers for graceful service
+                      degradation.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Node 4: Education -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div class="timeline-meta">
+                  <span class="timeline-company">Sikkim Manipal Institute of Technology</span>
+                  <span class="timeline-period">Class of 2023</span>
+                </div>
+                <h3 class="timeline-role">Bachelor of Technology in Computer Science</h3>
+                <span class="timeline-location"><svg class="icon-inline">
+                    <use href="#icon-map" />
+                  </svg>Sikkim, India</span>
+              </div>
+              <div class="timeline-details">
+                <p>Focused on Systems Design, Distributed Architectures, Database Management Systems, and
+                  Object-Oriented Principles.</p>
+                <p class="timeline-academic-gpa">Academic Record: <strong>GPA 8.90 / 10.00</strong></p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Grid Section -->
+    <section id="skills" class="skills-section">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">Technical Capability</span>
+          <h2 class="section-title">Skills & Tooling</h2>
+          <p class="section-desc">
+            A detailed overview of the languages, frameworks, databases, and engineering principles I utilize daily.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="skill-card">
+            <h4>Languages & Core Tech</h4>
+            <ul class="skill-list">
+              <li>Java (11/17/21)</li>
+              <li>SQL</li>
+              <li>JavaScript (ES6+)</li>
+              <li>C++</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h4>Backend & Microservices</h4>
+            <ul class="skill-list">
+              <li>Spring Boot</li>
+              <li>Spring Security</li>
+              <li>REST APIs</li>
+              <li>Hibernate & JPA</li>
+              <li>Apache Kafka</li>
+              <li>gRPC & Redis</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h4>Databases, Cloud & Ops</h4>
+            <ul class="skill-list">
+              <li>PostgreSQL</li>
+              <li>MySQL</li>
+              <li>MongoDB</li>
+              <li>Azure</li>
+              <li>Docker</li>
+              <li>CI/CD (GitHub Actions)</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h4>Testing & Quality</h4>
+            <ul class="skill-list">
+              <li>JUnit & Mockito</li>
+              <li>Selenium Automation</li>
+              <li>Postman / API Testing</li>
+              <li>SonarQube</li>
+              <li>System Design / TDD</li>
+              <li>Integration Testing</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Awards & Recognition -->
+        <div class="awards-container">
+          <div class="award-header">
+            <svg class="award-icon">
+              <use href="#icon-star" />
+            </svg>
+            <h3>Awards & Leadership Highlight</h3>
+          </div>
+          <div class="awards-grid">
+            <div class="award-card">
+              <span class="award-tag">Nomura Award</span>
+              <h5>Shining Star Award (Q3 2025)</h5>
+              <p>Received for architectural contributions to high-throughput financial trading and ledger reconciliation
+                frameworks.</p>
+            </div>
+            <div class="award-card">
+              <span class="award-tag">Mentoring</span>
+              <h5>Spring Boot Architecture Lead</h5>
+              <p>Actively mentored junior developers on microservices architecture patterns, unit test code coverage,
+                and clean-code design.</p>
+            </div>
+            <div class="award-card">
+              <span class="award-tag">General</span>
+              <h5>Problem Solving & Algorithms</h5>
+              <p>Familiar with robust algorithmic optimizers, transaction structures, and high-concurrency threads.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer / Contact -->
+  <footer class="footer">
+    <div class="section-container footer-container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Let's build reliable systems.</h3>
+          <p>Open to discussions on Spring Boot microservices, high-throughput message processing pipelines, or database
+            optimization.</p>
+          <div class="contact-info">
+            <div class="contact-item">
+              <svg class="icon">
+                <use href="#icon-email" />
+              </svg>
+              <a href="mailto:sumerkumar641@gmail.com">sumerkumar641@gmail.com</a>
+            </div>
+            <div class="contact-item">
+              <svg class="icon">
+                <use href="#icon-linkedin" />
+              </svg>
+              <a href="https://linkedin.com/in/sumerkumar" target="_blank" rel="noopener">linkedin.com/in/sumer-kumar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-contact-form">
+          <h4>Send a Message</h4>
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" class="form-input" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" class="form-input" placeholder="your.email@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" class="form-input" rows="4" placeholder="How can Sumer help you?" required style="resize: vertical; min-height: 100px;"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-sm" style="width: 100%;">Send Message</button>
+            <div class="form-status" id="form-status"></div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sumer Kumar. Designed and coded with organic systems design structures.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core Javascript (Backend simulation logic) -->
+</body>
+
+</html>
