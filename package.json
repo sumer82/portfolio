@@ -1,0 +1,13 @@
+{
+  "name": "sumer-kumar-portfolio",
+  "version": "1.0.0",
+  "description": "Premium backend systems engineering portfolio of Sumer Kumar",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
